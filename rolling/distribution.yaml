@@ -402,6 +402,12 @@ repositories:
         release: '{version}'
       url: https://github.com/ros/ros_tutorials.git
       version: 1.11.4
+  ros_workspace:
+    release:
+      tags:
+        release: '{version}'
+      url: https://github.com/ros2/ros_workspace.git
+      version: 1.0.3
   rosbag2:
     release:
       tags:
@@ -570,6 +576,12 @@ repositories:
         release: '{version}'
       url: https://github.com/ros2/rviz.git
       version: 17.0.0
+  spdlog_vendor:
+    release:
+      tags:
+        release: '{version}'
+      url: https://github.com/ros2/spdlog_vendor.git
+      version: 1.9.0
   sros2:
     release:
       tags:
@@ -624,6 +636,12 @@ repositories:
         release: '{version}'
       url: https://github.com/ros/urdfdom_headers.git
       version: 3.0.1
+  xacro:
+    release:
+      tags:
+        release: '{version}'
+      url: https://github.com/ros/xacro.git
+      version: 2.1.2
   yaml_cpp_vendor:
     release:
       tags:
