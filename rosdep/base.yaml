@@ -540,6 +540,9 @@ qt6-svg-dev:
     - qt6-svg-dev
     focal: null
     jammy: null
+rti-connext-dds-7.7.0:
+  ubuntu:
+    '*': [rti-connext-dds-7.7.0-ros]
 spdlog:
   conda:
   - spdlog
