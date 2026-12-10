@@ -14,7 +14,11 @@
 #            the C and C++ compilers after the platform's own. Either may
 #            stand under deb or rpm, for packages of that format only.
 #            Under rpm there may also be undefine_macros, RPM macros to
-#            undefine before the build. A release cannot carry a patch.
+#            undefine before the build. For a package that depends on a
+#            group, run_with_one_of names groups of which one member is
+#            enough where the package runs, each with the member that is
+#            preferred; without it the package requires every member that
+#            is built. A release cannot carry a patch.
 #
 # The packages of a repository are not listed. The build system finds
 # them in the source at the tag. See README.md.
@@ -390,6 +394,10 @@ repositories:
       version: 9.6.3
   rmw_implementation:
     release:
+      build:
+        rmw_implementation:
+          run_with_one_of:
+            rmw_implementation_packages: rmw_fastrtps_cpp
       skip:
       - test_rmw_implementation
       tags:
