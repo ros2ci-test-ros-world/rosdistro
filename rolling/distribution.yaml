@@ -12,8 +12,9 @@
 #            package gets, by package name: cmake_args, arguments given to
 #            CMake after all others, and compiler_flags, flags given to
 #            the C and C++ compilers after the platform's own. Either may
-#            stand under deb or rpm, for packages of that format only. A
-#            release cannot carry a patch.
+#            stand under deb or rpm, for packages of that format only.
+#            Under rpm there may also be undefine_macros, RPM macros to
+#            undefine before the build. A release cannot carry a patch.
 #
 # The packages of a repository are not listed. The build system finds
 # them in the source at the tag. See README.md.
@@ -245,6 +246,8 @@ repositories:
           rpm:
             compiler_flags:
             - -Wp,-U_FORTIFY_SOURCE
+            undefine_macros:
+            - _annotated_build
       tags:
         release: '{version}'
       url: https://github.com/ros2/mimick_vendor.git
