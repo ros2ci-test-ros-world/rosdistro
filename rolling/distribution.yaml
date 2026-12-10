@@ -14,7 +14,9 @@
 #            the C and C++ compilers after the platform's own. Either may
 #            stand under deb or rpm, for packages of that format only.
 #            Under rpm there may also be undefine_macros, RPM macros to
-#            undefine before the build. For a package that depends on a
+#            undefine before the build, and allow_absolute_rpath: true,
+#            for a package installed with an absolute run path, which the
+#            check of an RPM build otherwise refuses. For a package that depends on a
 #            group, run_with_one_of names groups of which one member is
 #            enough where the package runs, each with the member that is
 #            preferred; without it the package requires every member that
@@ -638,6 +640,10 @@ repositories:
       version: 3.0.4
   rviz:
     release:
+      build:
+        rviz2:
+          rpm:
+            allow_absolute_rpath: true
       tags:
         release: '{version}'
       url: https://github.com/ros2/rviz.git
