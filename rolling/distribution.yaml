@@ -8,6 +8,12 @@
 #   tags     how the tag of a version is named; the tag is the version
 #            itself when this is left out
 #   skip     packages in the repository that are not released
+#   build    how the build of a package differs from the build every
+#            package gets, by package name: cmake_args, arguments given to
+#            CMake after all others, and compiler_flags, flags given to
+#            the C and C++ compilers after the platform's own. Either may
+#            stand under deb or rpm, for packages of that format only. A
+#            release cannot carry a patch.
 #
 # The packages of a repository are not listed. The build system finds
 # them in the source at the tag. See README.md.
@@ -70,6 +76,10 @@ repositories:
       version: 1.10.0
   cyclonedds:
     release:
+      build:
+        cyclonedds:
+          cmake_args:
+          - -DAPPEND_PROJECT_NAME_TO_INCLUDEDIR=ON
       tags:
         release: '{version}'
       url: https://github.com/eclipse-cyclonedds/cyclonedds.git
@@ -100,12 +110,22 @@ repositories:
       version: 0.22.1
   fastcdr:
     release:
+      build:
+        fastcdr:
+          cmake_args:
+          - -DAPPEND_PROJECT_NAME_TO_INCLUDEDIR=ON
       tags:
         release: v{version}
       url: https://github.com/eProsima/Fast-CDR.git
       version: 2.3.8
   fastdds:
     release:
+      build:
+        fastdds:
+          cmake_args:
+          - -DINSTALL_EXAMPLES=OFF
+          - -DSECURITY=ON
+          - -DAPPEND_PROJECT_NAME_TO_INCLUDEDIR=ON
       tags:
         release: v{version}
       url: https://github.com/eProsima/Fast-DDS.git
@@ -220,6 +240,11 @@ repositories:
       version: 8.0.5
   mimick_vendor:
     release:
+      build:
+        mimick_vendor:
+          rpm:
+            compiler_flags:
+            - -Wp,-U_FORTIFY_SOURCE
       tags:
         release: '{version}'
       url: https://github.com/ros2/mimick_vendor.git
@@ -430,6 +455,11 @@ repositories:
       version: 1.0.3
   rosbag2:
     release:
+      build:
+        mcap_vendor:
+          deb:
+            cmake_args:
+            - -DFETCHCONTENT_FULLY_DISCONNECTED=OFF
       tags:
         release: '{version}'
       url: https://github.com/ros2/rosbag2.git
