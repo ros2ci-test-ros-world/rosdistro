@@ -20,6 +20,8 @@ release_platforms:
 repositories:
   ament_cmake:
     release:
+      skip:
+      - ament_cmake_python_test
       tags:
         release: '{version}'
       url: https://github.com/ament/ament_cmake.git
@@ -116,6 +118,8 @@ repositories:
       version: 1.3.1
   geometry2:
     release:
+      skip:
+      - test_tf2
       tags:
         release: '{version}'
       url: https://github.com/ros2/geometry2.git
@@ -188,12 +192,16 @@ repositories:
       version: 3.0.2
   launch:
     release:
+      skip:
+      - test_launch_testing
       tags:
         release: '{version}'
       url: https://github.com/ros2/launch.git
       version: 3.10.3
   launch_ros:
     release:
+      skip:
+      - test_launch_ros
       tags:
         release: '{version}'
       url: https://github.com/ros2/launch_ros.git
@@ -224,6 +232,8 @@ repositories:
       version: 2.6.1
   osrf_testing_tools_cpp:
     release:
+      skip:
+      - test_osrf_testing_tools_cpp
       tags:
         release: '{version}'
       url: https://github.com/osrf/osrf_testing_tools_cpp.git
@@ -326,6 +336,8 @@ repositories:
       version: 7.11.4
   rmw_connextdds:
     release:
+      skip:
+      - rmw_connextddsmicro
       tags:
         release: '{version}'
       url: https://github.com/ros2/rmw_connextdds.git
@@ -350,12 +362,16 @@ repositories:
       version: 9.6.3
   rmw_implementation:
     release:
+      skip:
+      - test_rmw_implementation
       tags:
         release: '{version}'
       url: https://github.com/ros2/rmw_implementation.git
       version: 3.2.4
   rmw_zenoh:
     release:
+      skip:
+      - test_rmw_zenoh_cpp
       tags:
         release: '{version}'
       url: https://github.com/ros2/rmw_zenoh.git
@@ -368,6 +384,10 @@ repositories:
       version: 3.6.3
   ros2_tracing:
     release:
+      skip:
+      - test_ros2trace
+      - test_tracetools
+      - test_tracetools_launch
       tags:
         release: '{version}'
       url: https://github.com/ros2/ros2_tracing.git
@@ -416,6 +436,9 @@ repositories:
       version: 0.35.0
   rosidl:
     release:
+      skip:
+      - rosidl_generator_tests
+      - rosidl_typesupport_introspection_tests
       tags:
         release: '{version}'
       url: https://github.com/ros2/rosidl.git
@@ -470,6 +493,8 @@ repositories:
       version: 0.5.0
   rosidl_typesupport:
     release:
+      skip:
+      - rosidl_typesupport_tests
       tags:
         release: '{version}'
       url: https://github.com/ros2/rosidl_typesupport.git
