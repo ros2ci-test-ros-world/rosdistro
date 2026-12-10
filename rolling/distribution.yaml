@@ -476,7 +476,7 @@ repositories:
       tags:
         release: '{version}'
       url: https://github.com/ros2/rosbag2.git
-      version: 0.35.0
+      version: 0.36.0
   rosidl:
     release:
       skip:
