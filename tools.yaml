@@ -23,6 +23,12 @@
 # version that a distribution has of its own: Ubuntu has packages of
 # colcon, and 0.5.0-100 ranks above its 0.5.0-1.
 #
+#   rpm             for a tool whose package is an RPM: "spec" names its
+#                   spec file, kept here because the project has none.
+#                   The spec gives the package's name and the rest of
+#                   its version. It is built for the RHEL targets; the
+#                   other tools are built for the Ubuntu ones.
+#
 # Under "binaries" are packages that cannot be built, because their source
 # is not public: RTI's Connext, which rmw_connextdds is built against.
 # Each is a set of Debian package files. A file is fetched once from its
@@ -64,6 +70,13 @@ binaries:
       url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-workspace_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
     version: 7.7.0.0
 tools:
+  bloom:
+    rpm:
+      spec: tools/bloom-rpm-macros.spec
+    tags:
+      release: '{version}'
+    url: https://github.com/ros-infrastructure/bloom.git
+    version: 0.14.4
   catkin_pkg:
     tags:
       release: '{version}'
