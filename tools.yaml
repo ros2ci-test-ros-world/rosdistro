@@ -94,6 +94,12 @@ tools:
       release: '{version}'
     url: https://github.com/colcon/colcon-bash.git
     version: 0.5.0
+  colcon-cd:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-cd.git
+    version: 0.2.1
   colcon-cmake:
     tags:
       release: '{version}'
@@ -115,6 +121,12 @@ tools:
       release: '{version}'
     url: https://github.com/colcon/colcon-defaults.git
     version: 0.2.9
+  colcon-devtools:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-devtools.git
+    version: 0.3.0
   colcon-library-path:
     debian_version: 100
     tags:
@@ -147,6 +159,12 @@ tools:
       release: '{version}'
     url: https://github.com/colcon/colcon-package-selection.git
     version: 0.2.10
+  colcon-parallel-executor:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-parallel-executor.git
+    version: 0.4.0
   colcon-pkg-config:
     debian_version: 100
     tags:
@@ -158,6 +176,12 @@ tools:
       release: '{version}'
     url: https://github.com/colcon/colcon-powershell.git
     version: 0.5.0
+  colcon-python-setup-py:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-python-setup-py.git
+    version: 0.2.9
   colcon-recursive-crawl:
     debian_version: 100
     tags:
@@ -187,6 +211,24 @@ tools:
       release: '{version}'
     url: https://github.com/colcon/colcon-zsh.git
     version: 0.5.0
+  dyndeb:
+    tags:
+      release: '{version}'
+    url: https://github.com/ros2ci-test-ros-world/dyndeb.git
+    version: 0.1.0
+  osrf_pycommon:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/osrf/osrf_pycommon.git
+    version: 2.1.7
+  python-bloom:
+    rpm:
+      spec: tools/python-bloom.spec
+    tags:
+      release: '{version}'
+    url: https://github.com/ros-infrastructure/bloom.git
+    version: 0.14.4
   rosdep:
     tags:
       release: '{version}'
