@@ -13,12 +13,143 @@
 #   version         the version of the project
 #   tags            how the tag of a version is named; the tag is the
 #                   version itself when this is left out
-#   debian_version  stands in place of the Debian-Version of stdeb.cfg,
-#                   for a package that has to be made again from the same
-#                   source
+#   debian_version  stands in place of the Debian-Version of stdeb.cfg
+#   upstream_version_suffix
+#                   stands in place of the Upstream-Version-Suffix of
+#                   stdeb.cfg, which follows the project's version
+#
+# The last two are for a package that has to be made again from the same
+# source, or that has to rank above a package of the same name and
+# version that a distribution has of its own: Ubuntu has packages of
+# colcon, and 0.5.0-100 ranks above its 0.5.0-1.
 tools:
   catkin_pkg:
     tags:
       release: '{version}'
     url: https://github.com/ros-infrastructure/catkin_pkg.git
     version: 1.1.1
+  colcon-argcomplete:
+    tags:
+      release: '{version}'
+    upstream_version_suffix: +upstream
+    url: https://github.com/colcon/colcon-argcomplete.git
+    version: 0.3.3
+  colcon-bash:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-bash.git
+    version: 0.5.0
+  colcon-cmake:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-cmake.git
+    version: 0.2.30
+  colcon-common-extensions:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-common-extensions.git
+    version: 0.3.0
+  colcon-core:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-core.git
+    version: 0.21.3
+  colcon-defaults:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-defaults.git
+    version: 0.2.9
+  colcon-library-path:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-library-path.git
+    version: 0.2.1
+  colcon-metadata:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-metadata.git
+    version: 0.3.1
+  colcon-notification:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-notification.git
+    version: 0.3.3
+  colcon-output:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-output.git
+    version: 0.2.14
+  colcon-package-information:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-package-information.git
+    version: 0.4.1
+  colcon-package-selection:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-package-selection.git
+    version: 0.2.10
+  colcon-pkg-config:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-pkg-config.git
+    version: 0.1.0
+  colcon-powershell:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-powershell.git
+    version: 0.5.0
+  colcon-recursive-crawl:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-recursive-crawl.git
+    version: 0.2.3
+  colcon-ros:
+    tags:
+      release: '{version}'
+    upstream_version_suffix: +upstream
+    url: https://github.com/colcon/colcon-ros.git
+    version: 0.5.0
+  colcon-ros-domain-id-coordinator:
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-ros-domain-id-coordinator.git
+    version: 0.2.4
+  colcon-test-result:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-test-result.git
+    version: 0.3.8
+  colcon-zsh:
+    debian_version: 100
+    tags:
+      release: '{version}'
+    url: https://github.com/colcon/colcon-zsh.git
+    version: 0.5.0
+  rosdistro:
+    tags:
+      release: '{version}'
+    url: https://github.com/ros-infrastructure/rosdistro.git
+    version: 1.1.0
+  rosdoc2:
+    tags:
+      release: '{version}'
+    url: https://github.com/ros-infrastructure/rosdoc2.git
+    version: 0.2.1
+  rospkg:
+    tags:
+      release: '{version}'
+    url: https://github.com/ros-infrastructure/rospkg.git
+    version: 1.6.3
+  vcstool:
+    tags:
+      release: '{version}'
+    url: https://github.com/dirk-thomas/vcstool.git
+    version: 0.3.0
