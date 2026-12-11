@@ -2,6 +2,11 @@
 # Index of the test rosdistro. See REP 153 for the format.
 ---
 distributions:
+  lyrical:
+    distribution: [lyrical/distribution.yaml]
+    distribution_status: active
+    distribution_type: ros2
+    python_version: 3
   rolling:
     distribution: [rolling/distribution.yaml]
     distribution_status: rolling
