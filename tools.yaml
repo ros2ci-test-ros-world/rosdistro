@@ -1,0 +1,24 @@
+# The tool packages: the Python packages that the builds, and some of the
+# built packages, need and that are not ROS packages. They belong to no
+# ROS distribution, which is why they are listed here and not in a
+# distribution file.
+#
+# Each is built from its source at a tag, as its own stdeb.cfg describes
+# it: one package for each section of that file, named python3- and the
+# section's name, with the version <version>-<Debian-Version>. A tool
+# package is built once and serves every target, so its version carries
+# nothing of a target.
+#
+#   url             the source repository
+#   version         the version of the project
+#   tags            how the tag of a version is named; the tag is the
+#                   version itself when this is left out
+#   debian_version  stands in place of the Debian-Version of stdeb.cfg,
+#                   for a package that has to be made again from the same
+#                   source
+tools:
+  catkin_pkg:
+    tags:
+      release: '{version}'
+    url: https://github.com/ros-infrastructure/catkin_pkg.git
+    version: 1.1.1
