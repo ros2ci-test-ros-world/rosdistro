@@ -242,8 +242,8 @@ tools:
   rosdoc2:
     tags:
       release: '{version}'
-    url: https://github.com/ros-infrastructure/rosdoc2.git
-    version: 0.2.1
+    url: https://github.com/ros2ci-test-ros-world/rosdoc2.git
+    version: 0.2.1.post20261211
   rospkg:
     tags:
       release: '{version}'
