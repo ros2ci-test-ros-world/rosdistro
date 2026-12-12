@@ -40,6 +40,10 @@ read the file, but it means something else:
 - `tags: release:` says how a version's tag is named. Left out, the tag is
   the version.
 - `skip` lists packages of the repository that are not released.
+- `docs: false` says that the repository's documentation is not built.
+  ros/rosdistro says the same by giving a repository no `doc` entry; the
+  repositories marked here are those it gives none. The documentation of
+  every other package is built with its package.
 - The packages are not listed. The build system reads them from the source
   at the tag. An existing tool that reads this file therefore sees only the
   repository's own name as its package.

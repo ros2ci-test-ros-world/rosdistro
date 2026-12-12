@@ -22,6 +22,10 @@
 #            preferred; without it the package requires every member that
 #            is built. A release cannot carry a patch.
 #
+#   docs     false for a repository whose documentation is not built: one
+#            that the real rosdistro gives no "doc" entry. Its packages are
+#            built all the same.
+#
 # The packages of a repository are not listed. The build system finds
 # them in the source at the tag. See README.md.
 ---
@@ -87,6 +91,7 @@ repositories:
         cyclonedds:
           cmake_args:
           - -DAPPEND_PROJECT_NAME_TO_INCLUDEDIR=ON
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/eclipse-cyclonedds/cyclonedds.git
@@ -121,6 +126,7 @@ repositories:
         fastcdr:
           cmake_args:
           - -DAPPEND_PROJECT_NAME_TO_INCLUDEDIR=ON
+      docs: false
       tags:
         release: v{version}
       url: https://github.com/eProsima/Fast-CDR.git
@@ -139,6 +145,7 @@ repositories:
       version: 3.6.3
   foonathan_memory_vendor:
     release:
+      docs: false
       tags:
         release: v{version}
       url: https://github.com/eProsima/foonathan_memory_vendor.git
@@ -159,6 +166,7 @@ repositories:
       version: 0.8.1
   googletest:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ament/googletest.git
@@ -183,6 +191,7 @@ repositories:
       version: 0.5.2
   iceoryx:
     release:
+      docs: false
       tags:
         release: v{version}
       url: https://github.com/eclipse-iceoryx/iceoryx.git
@@ -235,6 +244,7 @@ repositories:
       version: 0.30.3
   libyaml_vendor:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ros2/libyaml_vendor.git
@@ -274,6 +284,7 @@ repositories:
       version: 2.3.1
   performance_test_fixture:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ros2/performance_test_fixture.git
@@ -462,6 +473,7 @@ repositories:
       version: 1.11.4
   ros_workspace:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ros2/ros_workspace.git
@@ -650,6 +662,7 @@ repositories:
       version: 17.0.0
   spdlog_vendor:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ros2/spdlog_vendor.git
@@ -662,6 +675,7 @@ repositories:
       version: 0.17.1
   tango_icons_vendor:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ros-visualization/tango_icons_vendor.git
@@ -680,6 +694,7 @@ repositories:
       version: 0.12.1
   uncrustify_vendor:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ament/uncrustify_vendor.git
@@ -716,6 +731,7 @@ repositories:
       version: 2.1.2
   yaml_cpp_vendor:
     release:
+      docs: false
       tags:
         release: '{version}'
       url: https://github.com/ros2/yaml_cpp_vendor.git
