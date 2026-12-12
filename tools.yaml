@@ -39,35 +39,35 @@ binaries:
   rti-connext-dds:
     packages:
     - sha256: dbfce25df54e8ec15de46f053f6dd6a256b1e455b593aef15a1460e60476ca42
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-common_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-common_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
     - sha256: fcb011ccd43f8549c1a7eb56f62da6847071c745f448d81d51d31f02a40fa02c
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-env_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-env_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: ca9f73f432e4e2ec5e7b0ce63aead00f469b440920807ff1184449441944507b
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-env-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-env-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
     - sha256: 73ab5e4ab8d3cb93ce1bcd35c9029a042ebaf95b79ca936a9b906fa766e095eb
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-jre_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-jre_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: 6d1b0264b834591dbee74e710de1e168ca4b2a7c561b6d98d9c00dc7035fa5d9
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: 7ced04750b554d037dc2d449a6c4168263ec9b6fa81b15ef8beb6a99863be83d
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: b956970d1416a54a15d4cb7da51f89a49af54568db8a7a1760b02701ae4fd497
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib-dbg_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib-dbg_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: 65661b85263ec5b1d8c3b27443b9f3f7341f6a510824c5df45e9625b62647ee7
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib-dbg-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib-dbg-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: e1e55081cce38da4bc296027d4298e85ae65cbad19122e74393a6eafd80c50d0
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib-dev_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib-dev_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: 85ec832422df9b1d3d2b7c47ae84322696ae95aa93a05f5909703689cb18d2b9
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib-dev-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib-dev-amd64_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: 33b8dc57c82e1771b11a2902720dc9894411cbd72c8cc6efde6398b4e8f426fa
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-lib-host_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-lib-host_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: cbabaa642671ee57bfc7f13c3e7436572af44e41bfb5e56da2ac51132994b0b0
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0-ros/rti-connext-dds-7.7.0-ros_7.7.0.0-er1-1resolute_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-ros_7.7.0.0-er1-1resolute_amd64.deb
     - sha256: c1a204b5b5dfb9fbcb4ebfb3291f2427c5cc1825c1bc0b3005604f70a104c29b
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-rtiddsgen_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-rtiddsgen_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: e0251441a3ce312cc072fdce1907fe3ebab8b5aa575a78a61ea3b329ab6c33b9
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-tools-cli_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-tools-cli_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_amd64.deb
     - sha256: fafda91f3270c32ffb62915bd3466485f37ddb21e136f29b2ba7c024a0252c5d
-      url: http://repo.ros2.org/ubuntu/testing/pool/main/r/rti-connext-dds-7.7.0/rti-connext-dds-7.7.0-workspace_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
+      url: http://127.0.0.1:18700/rti-connext-dds-7.7.0-workspace_7.7.0.0-1~20260326T203053+fefe96c-1bookworm~20260326_all.deb
     version: 7.7.0.0
 tools:
   bloom:
